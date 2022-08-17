@@ -9,8 +9,7 @@ Information that helps you to be successful in the day-to-day use of our softwar
 
 and more! To search, browse the list of articles found in the Table of Contents or use the search options found above and on the homepage of this site.
 
-Copyright © 1992 - et. al. Northwest Software Technologies, Inc. All rights reserved.
-
+### Copyright © 1992 - et. al. Northwest Software Technologies, Inc. All rights reserved.
 All materials appearing in this and all documents published on this site are protected by federal copyright, intellectual property, anti-piracy laws and worldwide treaty provisions. All copyrights on such materials is held by Northwest Software Technologies, Inc.. None of the materials may be copied, reproduced, modified, published, uploaded, posted, transmitted, used in the production of competitive products or distributed in any form or by any means without the expressed written consent of Northwest Software Technologies, Inc.. All rights not expressly granted herein are reserved. Any unauthorized use of the materials appearing on this site constitutes a violation of federal copyright, trademark and other applicable laws, and may result in criminal prosecution or civil penalties.
 
-Author/Publisher: Mr. Jack Wilson, Jr.
+<p align="right">Author/Publisher: Mr. Jack Wilson, Jr.</p>
