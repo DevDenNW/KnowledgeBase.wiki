@@ -4,9 +4,9 @@ Documents published on this site are provided for the exclusive and private use 
 
 Information that helps you to be successful in the day-to-day use of our software application suite is a key to success. We provide access to this content 24/7 to allow you the freedom to work when it is most convenient for you. End-users are provided access free of charge to our online Support Reference Center. Users gain access to:
 
-    Instructional materials for our software.
-    Application and utility downloads.
-    Full text search KnowledgeBase.
+   * Instructional materials for our software.
+* Application and utility downloads.
+* Full text search KnowledgeBase.
 
 and more! To search, browse the list of articles found in the Table of Contents or use the search options found above and on the homepage of this site.
 
