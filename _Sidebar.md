@@ -6,4 +6,4 @@
 - [[Auction Tracker Stage! v3.00]]
 
 ## Banquet
-- [[Banquet Doc]]
+- [[Banquet-Tracker v4.00 Guide To Getting Started]]
