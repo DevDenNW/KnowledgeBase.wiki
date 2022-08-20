@@ -10,3 +10,4 @@
 ## Banquet
 - [[Banquet-Tracker v4.00 Guide To Getting Started]]
 - [[Banquet Tracker: On Site Training Agreement]]
+- [[Fundraising Banquet Guidelines]]
