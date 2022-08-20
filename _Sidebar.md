@@ -5,6 +5,7 @@
 - [[Auction Night Setup: Software Configuration]]
 - [[Auction Tracker Stage! v3.00]]
 - [[Bidding Frenzy (Enhancing Your Benefit Auction)]]
+- [[Can I split a successful bid among several bidders?]]
 
 ## Banquet
 - [[Banquet-Tracker v4.00 Guide To Getting Started]]
