@@ -1,1 +1,1 @@
-<p align="right">Tracker-Series Application KnowledgeBase </p>
+<p align="right">Sample Application KnowledgeBase 1</p>
