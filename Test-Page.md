@@ -7,3 +7,6 @@ This is a test of various syntax
 
 1. Item #1
 2. Item #2
+
+- Command #1
+- Command #2
