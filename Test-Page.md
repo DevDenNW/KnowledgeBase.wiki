@@ -9,4 +9,6 @@ This is a test of various syntax
 2. Item #2
 
 - Command #1
+   - Subcommand
+   - Subcommand
 - Command #2
