@@ -4,3 +4,6 @@ This is a test of various syntax
 
 > This is a command
 > - Subcommand
+
+1. Item #1
+2. Item #2
