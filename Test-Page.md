@@ -12,3 +12,6 @@ This is a test of various syntax
    - Subcommand
    - Subcommand
 - Command #2
+
+
+[link](https://www.example.com/my%20great%20page)
