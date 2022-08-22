@@ -16,12 +16,5 @@ This is a test of various syntax
 
 [link](https://www.example.com/my%20great%20page)
 
-<style>
-red { color: red }
-yellow { color: yellow }
-</style>
-
-<red> red color markdown text</red>
-<yellow> red color markdown text</yellow>
-
+<span style="color:red;">I am red</span>
 
