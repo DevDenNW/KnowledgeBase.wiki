@@ -16,5 +16,10 @@ This is a test of various syntax
 
 [link](https://www.example.com/my%20great%20page)
 
-<span style="color:red;">I am red</span>
+> :bulb: **Tip:** Remember to appreciate the little things in life.
 
+> :heavy_check_mark: **Success:** Sunrises are beautiful.
+
+> :warning: **Warning:** Do not push the big red button.
+
+> :x: **Danger:** Sunrises are beautiful.
