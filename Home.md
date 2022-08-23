@@ -1,4 +1,4 @@
-![Sample KnowledgeBase](https://www.wilsonjd.com/img/KnowledgeBase.jpg)
+![Sample KnowledgeBase](https://github.com/DevDenNW/KnowledgeBase/blob/main/KnowledgeBase.jpg)
 
 Documents published on this site are provided for the exclusive and private use of our software license holders only. You must accept our copyright terms and conditions before accessing this content.
 
