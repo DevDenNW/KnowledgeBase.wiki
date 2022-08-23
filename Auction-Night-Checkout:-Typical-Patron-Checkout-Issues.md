@@ -30,8 +30,3 @@ If a staff member cannot fix a financial issue within a reasonable amount of tim
 
 **KB Document:** #002508-001<br>
 **Application(s) Affected:** Auction-Tracker | Generation 3
-
-
-
-
-
