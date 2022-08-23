@@ -6,7 +6,7 @@ The pace at which Bidding Frenzy is performed is fast and furious, as everyone i
 
 As for the page in the auction catalog, be sure to include the items offered and information on how the Bidding Frenzy process works. This information gives guests an understanding of how the auction committee plans to proceed with this process. For example:<br><br>
 
-**Item #20 - Bidding Frenzy**
+**Item #20 - Bidding Frenzy**<br>
 Tonight we are pleased to offer Bidding Frenzy during our live auction. We have collected some of the better dining experiences that Seattle has to offer to make the frenzy fun, exciting and FRENZIED.
 
 Our auctioneer, will quickly call out the item number and the first bid number in the air that Kip calls, wins the frenzy. Hold your bid card high and take part in the frenzied part of the live auction. You could end up with a great dinner! 
