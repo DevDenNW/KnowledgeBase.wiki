@@ -26,12 +26,10 @@ One issue that can slow down the entire checkout process is the real-time, live 
 
 ### If You Cannot Resolve A Problem Encountered
 If a staff member cannot fix a financial issue within a reasonable amount of time, provide the patron with a business card and explain that the organization will get back to them the first of the following week. Patrons are far more understanding if you are upfront with them and do not make them wait.
+<br><br><br><br>
 
-
-KB Document:   #002508-001<br>
-Original Post:  08/25/00<br>
-Last Updated:   12/14/10<br>
-Application(s) Affected:  Auction-Tracker | Generation 3
+**KB Document:** #002508-001<br>
+**Application(s) Affected:** Auction-Tracker | Generation 3
 
 
 
