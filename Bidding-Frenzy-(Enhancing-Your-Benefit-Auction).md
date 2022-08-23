@@ -11,12 +11,6 @@ Tonight we are pleased to offer Bidding Frenzy during our live auction. We have 
 
 Our auctioneer, will quickly call out the item number and the first bid number in the air that Kip calls, wins the frenzy. Hold your bid card high and take part in the frenzied part of the live auction. You could end up with a great dinner! 
 
-<html><body>
-<!--StartFragment--><div><span style="font-size: 12pt;"><br>
-          </span>
-        </div>
-        
-
 #20A | Ivar's Salmon House                                      Donated by Jerry Carlson | $75.00
 -- | -- | --
 #20B | Ruth Chris Steak House                                      Donated by Ruth Chris Steak House | $100.00
@@ -27,20 +21,7 @@ Our auctioneer, will quickly call out the item number and the first bid number i
 #20G | Azteca Restaurants                                      Donated by Azteca, Inc. | $60.00
 #20H | Ponti Seafood Grill                                      Donated by Bob & Randi Anderson | $85.00
 
-<!--EndFragment-->
-</body>
-</html>
+<br><br><br><br>
 
-KB Document:  #980207-001
-
-Original Post:   07/02/98
-
-Last Updated:   12/14/11
-
-Application(s) Affected:   Auction-Tracker | Generation 3
-
-
-
-
-
-
+**KB Document:** #980207-001<br>
+**Application(s) Affected:** Auction-Tracker | Generation 3
