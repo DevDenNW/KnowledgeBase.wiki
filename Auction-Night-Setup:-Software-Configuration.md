@@ -47,14 +47,7 @@ Upon conclusion of the event, event data must be transferred back to the compute
 * Follow the instructions found in the Guide To Getting Started to install the software and remember, Auction-Tracker itself is only installed on one computer. Not every computer on the network.
 
 * Computers that are used for checkout should be set up at the venue by no later than 11a. local time. This provides the individual in charge of the network plenty of time to test and resolve any issues well before the start of the event and prevents panic. Preparation does not end when the event staff leaves the office. Access to the information is key to completing the event.
+<br><br><br><br>
 
-
-
-
-KB Document:   #080206-003
-
-Original Post:  08/02/06
-
-Last Updated:   03/22/12
-
-Application(s) Affected:   Auction-Tracker | Generation 3
+**KB Document:** #080206-003<br>
+**Application(s) Affected:** Auction-Tracker | Generation 3
