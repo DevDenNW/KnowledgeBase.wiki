@@ -1,6 +1,6 @@
 Auction-Tracker Stage! v3.00 is a single-user, standalone, easy-to-use multimedia software application designed for use with Auction-Tracker v6.00 and v7.00. The application is specifically designed to provide the benefit auctioneer calling a live gala event with the actual name of the guest as it relates to a bid number. This gives the auctioneer the necessary information to thank a bidder personally by name. Download and install from the link below.
 
-File Size: 383 KB
+**File Size:** 383 KB
 <br><br><br><br>
 
 **KB Document:** Download<br>
