@@ -3,11 +3,7 @@ This document provides complete information relating to the installation and con
 The document is accessible via the following link:
 
 [BT4 - Guide To Getting Started](https://devdennw.clickhelp.co/articles/portfolio-document-2/bt4-guide-to-getting-started)
+<br><br><br><br>
 
-KB Document:   #000601-002
-
-Original Post:   06/01/2020
-
-Last Updated:  06/01/2020
-
-Application(s) Affected:   Banquet-Tracker | Generation 3
+**KB Document:** #000601-002<br>
+**Application(s) Affected:** Banquet-Tracker | Generation 3
