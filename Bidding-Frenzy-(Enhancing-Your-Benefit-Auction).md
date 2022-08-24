@@ -22,8 +22,7 @@ Our auctioneer, will quickly call out the item number and the first bid number i
 | #20G      | Ponti Seafood Grill Donated by Bob and Randi Anderson    | $85.00            |
 | #20H      | Ivar's Salmon House Donated by Jerry Carlson             | $150.00           |
 
-<br><br><br><br>
-
+<br><br>
 
 **KB Document:** #980207-001<br>
 **Application(s) Affected:** Auction-Tracker | Generation 3
