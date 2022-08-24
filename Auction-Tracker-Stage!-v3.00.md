@@ -6,5 +6,5 @@ Auction-Tracker Stage! v3.00 is a single-user, standalone, easy-to-use multimedi
 <br><br>
 
 
-**KB Document:** Download<br>
+**KB Document:** #111016-001<br>
 **Application(s) Affected:** Auction-Tracker | Generation 2 and 3
