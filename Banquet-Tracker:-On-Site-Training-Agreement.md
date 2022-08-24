@@ -7,6 +7,5 @@ To submit please scan and email to support@company.com or fax to XXX.XXX.XXXX.
 [<img align="right" src="/DevDenNW/KnowledgeBase/blob/main/Download.png"><div align="right"><br><br>Download</div>](https://www.devdennw.com/downloads/logo.png)
 <br><br>
 
-
 **KB Document:** #111908-002<br>
 **Application(s) Affected:** Banquet-Tracker | Generation 3
