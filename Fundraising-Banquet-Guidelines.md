@@ -54,11 +54,8 @@ Let them know precisely how much you want to raise. (The more up-front you are w
 Ask them if they feel comfortable saying "no," but ask them to consider saying "yes."
 
 Do you have any other tips that will make this list even more valuable to others? We invite you to let us know what they are, and we will add them to this discussion.
+<br><br><br><br>
 
-KB Document:  #980108-001
+**KB Document:** #980108-001<br>
+**Application(s) Affected:** Banquet-Tracker | All Releases
 
-Original Post:  08/01/98
-
-Last Updated:  06/19/14
-
-Application(s) Affected:  Banquet-Tracker
