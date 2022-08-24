@@ -2,7 +2,10 @@ Two options are available for Banquet-Tracker application training. Training is 
 
 To submit please scan and email to support@nwsoftware.com or fax to XXX.XXX.XXXX.
 
- [![Sample KnowledgeBase](/DevDenNW/KnowledgeBase/blob/main/Download.png)<br>Download](https://www.devdennw.com/downloads/logo.png)
+[![Sample KnowledgeBase](/DevDenNW/KnowledgeBase/blob/main/Download.png)<br>Download](https://www.devdennw.com/downloads/logo.png)
+
+[![Sample KnowledgeBase]<img align="right" src="/DevDenNW/KnowledgeBase/blob/main/Download.png"><br>Download](https://www.devdennw.com/downloads/logo.png)
+
 <br><br><br><br>
 
 
