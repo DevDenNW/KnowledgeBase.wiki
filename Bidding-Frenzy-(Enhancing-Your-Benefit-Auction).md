@@ -6,22 +6,24 @@ The pace at which Bidding Frenzy is performed is fast and furious, as everyone i
 
 As for the page in the auction catalog, be sure to include the items offered and information on how the Bidding Frenzy process works. This information gives guests an understanding of how the auction committee plans to proceed with this process. For example:<br><br>
 
-**Item #20 - Bidding Frenzy**<br>
+**Catalog #20 - Bidding Frenzy**<br>
 Tonight we are pleased to offer Bidding Frenzy during our live auction. We have collected some of the better dining experiences that Seattle has to offer to make the frenzy fun, exciting and FRENZIED.
 
 Our auctioneer, will quickly call out the item number and the first bid number in the air that Kip calls, wins the frenzy. Hold your bid card high and take part in the frenzied part of the live auction. You could end up with a great dinner! 
 
-#20A | Ivar's Salmon House                                      Donated by Jerry Carlson | $75.00
--- | -- | --
-#20B | Ruth Chris Steak House                                      Donated by Ruth Chris Steak House | $100.00
-#20C | T.S. McHugh's                                      Donated by T.S. McHugh's | $100.00
-#20D | Thai House                                      Donated by Arlene Johnson | $75.00
-#20E | Mario's Little Italy                                      Donated by Mario's | $150.00
-#20F | Lake Union Bar & Grill                                      Donated by Lake Union Bar & Grill | $200.00
-#20G | Azteca Restaurants                                      Donated by Azteca, Inc. | $60.00
-#20H | Ponti Seafood Grill                                      Donated by Bob & Randi Anderson | $85.00
+| Catalog # | Restaurant Items For Bidding Frenzy                      | Fair Market Value |
+|-----------|----------------------------------------------------------|-------------------|
+| #20A      | Ruth Chris Steak House Donated by Ruth Chris Steak House | $225.00           |
+| #20B      | T.S. McHugh's Seafood Donated by Tom and Gina McHughs    | $100.00           |
+| #20C      | Thai House Donated By Arlene Johnson                     | $75.00            |
+| #20D      | Mario's Little Italy Donated by Barry Olson              | $150.00           |
+| #20E      | Lake Union Bar & Grill Donated by The Davis Family       | $200.00           |
+| #20F      | Azteca Restaurants Donated by Azteca, Inc.               | $90.00            |
+| #20G      | Ponti Seafood Grill Donated by Bob and Randi Anderson    | $85.00            |
+| #20H      | Ivar's Salmon House Donated by Jerry Carlson             | $150.00           |
 
 <br><br><br><br>
+
 
 **KB Document:** #980207-001<br>
 **Application(s) Affected:** Auction-Tracker | Generation 3
