@@ -17,7 +17,7 @@ As a part of the corporation's application support process, Knowledge Base docum
 These documents are made available from the cloud-based application support database provided to the user community for research as a part of their application support agreement.
 
 
-### About This Document
-This document contains a small illustrative example of the documents provided to the user community. The information contained in the documents making up this sample are considered common knowledge to the event fundraising market. 
+### About This Repository
+This portfolio sample is built on GitHub using the Markdown language. It contains an illustrative example of the documents provided to the Tracker-Series user community. The information contained in the documents making up this sample are considered common knowledge to the event fundraising market.  
 
 The live version of these documents contain application support phone numbers, email addresses, and external links to supporting websites. For illustration purposes, this information has been removed for privacy reasons. As Northwest Software and its application suite was sold to another developer at the end of 2017, website URLs noted in this document are the publisher's original websites. (Which no longer exist.)
