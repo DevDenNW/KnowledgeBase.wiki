@@ -1,5 +1,7 @@
 ## Table of Contents
 - [[Home]]
+- [[Preface: About This Document]]
+
 ## Auction
 - [[Auction Night Checkout: Typical Patron Checkout Issues]]
 - [[Auction Night Setup: Software Configuration]]
