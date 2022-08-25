@@ -2,7 +2,7 @@
 
 Documents published on this site are provided for the exclusive and private use of our software license holders only. You must accept our copyright terms and conditions before accessing this content.
 
-## Searching This KnowledgeBase
+### Searching This KnowledgeBase
 Information that helps you to be successful in the day-to-day use of our software application suite is a key to success. We provide access to this content 24/7 to allow you the freedom to work when it is most convenient for you. End-users are provided access free of charge to our online Support Reference Center. Users gain access to:
 
 * Instructional materials for our software.
