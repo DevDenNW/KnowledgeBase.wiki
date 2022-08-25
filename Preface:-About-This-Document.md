@@ -1,12 +1,12 @@
 ### Document Background
 
-Software Application:  Auction-Tracker
-Author/Publisher:      Jack Wilson, Jr.
-Original Document Published:  May 1993
-Moved to Confluence:  August 2016
-Moved to ClickHelp:  June 2021
-Previous Content Platforms: WordPefect MS-DOS, WordPerfect Windows, Context and HTML Help
-Publish Platforms:  Adobe PDF, HTML, Content Management Platform
+Software Application:  Auction-Tracker<br>
+Author/Publisher:      Jack Wilson, Jr.<br>
+Original Document Published:  May 1993<br>
+Moved to Confluence:  August 2016<br>
+Moved to ClickHelp:  June 2021<br>
+Previous Content Platforms: WordPefect MS-DOS, WordPerfect Windows, Context and HTML Help<br>
+Publish Platforms:  Adobe PDF, HTML, Content Management Platform<br>
 
 ### About Auction-Tracker
 A member of the Tracker-Series application suite, Auction-Tracker is the pioneering application for managing event fundraising gala events.
