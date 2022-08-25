@@ -1,20 +1,21 @@
 ### Document Background
 
-**Software Application:** &emsp; Tracker-Series <br>
+**Software Application:** &emsp; Tracker-Series Suite<br>
 **Author/Publisher:** &emsp; Jack Wilson, Jr.<br>
 **Original Published:** &emsp; May 1993<br>
-**Moved to Confluence:** &emsp; August 2016<br>
+**Moved to Kayako:** &emsp; August 2007<br>
 **Moved to ClickHelp:** &emsp; June 2021<br>
-**Previous Content Platforms:** &emsp; WordPefect MS-DOS, WordPerfect Windows, Context and HTML Help<br>
-**Publish Platforms:** &emsp; Adobe PDF, HTML, Content Management Platform<br>
+**Previous Content Platforms:** &emsp; WordPefect MS-DOS and Windows, Context and HTML Help<br>
+**Publish Platforms:** &emsp; Adobe PDF, HTML, Content Management Platforms<br>
 
-### About Auction-Tracker
-A member of the Tracker-Series application suite, Auction-Tracker is the pioneering application for managing event fundraising gala events.
-
-Auction-Tracker is a powerful software application tool, designed to help nonprofit organizations manage their benefit auction event fundraising activities. Auction-Tracker provides complete management for all disciplines of benefit auctions from the traditional fundraising gala to Art, Wine, and International Festival of Trees. Modular in design, only use those features that are required to manage your event.
-
+### About The Tracker-Series
+The Tracker-Series is the pioneering suite of applications designed to manage fundraising charitable events. Events include benefit auctions, banquets, golf tournaments and pledge-based (A'Thon) events. Four applications and a series of add-ins made up the suite. Under Mr. Wilson's ownership, 1985 to 2017, these applications helped 501(c)(3), 501(c)(4) and 501(c)(9) nonprofits raise funds for great causes across North America. 
 
 ### Document Focus
+As a part of the corporation's application support process, Knowledge Base documents are designed to supplement an application's documentation.  
+
+
+
 This document is made available from the Help Menu within the application. It is written to give users an overview of the application and what is available to them in terms of support. It contains an application introduction, how to access various support and corporate websites, after-market services, application, and event fundraising definitions.
 
 Auction-Tracker is used by individuals from all walks of life and professions. This includes both nonprofit staff members and volunteers. Many of the individuals who use Auction-Tracker have never managed an event fundraiser and are now being asked by the nonprofit they support to volunteer their time and talent. This document is written to give these individuals a head-start on managing the event fundraising process.
