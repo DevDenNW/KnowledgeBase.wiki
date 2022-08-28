@@ -1,15 +1,39 @@
 ### Document Background
-
-|                                |                                                       |
-|--------------------------------|-------------------------------------------------------|
-| **Software Application**       | Tracker-Series Suite                                  |
-| **Author/Publisher**           | Jack Wilson, Jr.                                      |
-| **Original Published**         | May 1993                                              |
-| **Moved To Kayako**            | August 2007                                           |
-| **Moved To Clickhelp**         | June 2021                                             |
-| **Moved To GitHub**            | August 2022                                           |
-| **Previous Content Platforms** | WordPerfect MS-DOS and Windows, Context and HTML Help |
-| **Publish Platforms**          | Adobe PDF, HTML, Content Management Platforms         |
+<table align="left">
+    <tr>
+        <td align="left"><strong>Software Application</strong></td>
+        <td align="left">Tracker-Series Suite</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Author/Publisher</strong></td>
+        <td align="left">Jack Wilson, Jr.</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Original Published</strong></td>
+        <td align="left">May 1993</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Moved To Kayako</strong></td>
+        <td align="left">August 2007</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Moved To Clickhelp</strong></td>
+        <td align="left">June 2021</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Moved To GitHub</strong></td>
+        <td align="left">August 2022</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Previous Content Platforms</strong></td>
+        <td align="left">WordPerfect MS-DOS and Windows, Context and HTML Help</td>
+    </tr>
+    <tr>
+        <td align="left"><strong>Publish Platforms</strong></td>
+        <td align="left">Adobe PDF, HTML, Content Management Platforms</td>
+    </tr>
+</table>
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ### About The Tracker-Series
 The Tracker-Series is the pioneering suite of applications designed to manage fundraising charitable events. Events include benefit auctions, banquets, golf tournaments and pledge-based (A'Thon) events. Four applications and a series of add-ins made up the suite. Under Mr. Wilson's ownership, 1985 to 2017, these applications helped 501(c)(3), 501(c)(4) and 501(c)(9) nonprofits raise funds for great causes across North America. 
