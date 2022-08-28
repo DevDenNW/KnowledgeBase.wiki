@@ -1,12 +1,15 @@
 ### Document Background
 
-**Software Application:** &emsp; Tracker-Series Suite<br>
-**Author/Publisher:** &emsp; Jack Wilson, Jr.<br>
-**Original Published:** &emsp; May 1993<br>
-**Moved to Kayako:** &emsp; August 2007<br>
-**Moved to ClickHelp:** &emsp; June 2021<br>
-**Previous Content Platforms:** &emsp; WordPefect MS-DOS and Windows, Context and HTML Help<br>
-**Publish Platforms:** &emsp; Adobe PDF, HTML, Content Management Platforms<br>
+|                                |                                                       |
+|--------------------------------|-------------------------------------------------------|
+| **Software Application**       | Tracker-Series Suite                                  |
+| **Author/Publisher**           | Jack Wilson, Jr.                                      |
+| **Original Published**         | May 1993                                              |
+| **Moved To Kayako**            | August 2007                                           |
+| **Moved To Clickhelp**         | June 2021                                             |
+| **Moved To GitHub**            | August 2022                                           |
+| **Previous Content Platforms** | WordPerfect MS-DOS and Windows, Context and HTML Help |
+| **Publish Platforms**          | Adobe PDF, HTML, Content Management Platforms         |
 
 ### About The Tracker-Series
 The Tracker-Series is the pioneering suite of applications designed to manage fundraising charitable events. Events include benefit auctions, banquets, golf tournaments and pledge-based (A'Thon) events. Four applications and a series of add-ins made up the suite. Under Mr. Wilson's ownership, 1985 to 2017, these applications helped 501(c)(3), 501(c)(4) and 501(c)(9) nonprofits raise funds for great causes across North America. 
