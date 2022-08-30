@@ -2,7 +2,7 @@ Technically, it is against IRS regulations for an auction item to be split betwe
 
 However, there are some items you can split into two or more items, selling the new item(s) to each bidder. For example, a Christmas dinner for four individuals valued at $400. Instead of entering the dinner for four as one auction item, enter the item as four individual auction items called "Guest For Christmas Dinner" valued at $100 each. Give each item its own catalog number and post the successful bids to each guest account.
 
-> :warning: This must be done prior to the item being sold.
+>:warning: Warning: This must be done prior to the item being sold.
 
 The result is a Guest Statement that provides the proper fair market value with an associated bid amount.
 
