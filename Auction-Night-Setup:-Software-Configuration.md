@@ -2,7 +2,7 @@ Northwest Software recommends that the checkout area be equipped with one comple
 
 Workstations must be networked together for the data to be accessed by all computers in use for checkout. For ease of networking, a peer-to-peer network is recommended. One workstation must be designated as the Auction Night Server and is the only computer where Auction-Tracker is fully installed.
 
->:bulb: The computer where Auction-Tracker is currently installed and the computer acting as the Auction Night Server must accept USB Flash drives (commonly known as a memory stick or thumb drive). Follow these steps to move the organization's copy of Auction-Tracker to the event:
+>:bulb: **Tip:** The computer where Auction-Tracker is currently installed and the computer acting as the Auction Night Server must accept USB Flash drives (commonly known as a memory stick or thumb drive). Follow these steps to move the organization's copy of Auction-Tracker to the event:
 
 ### On-Site Pre-Event Installation
 The computer where Auction-Tracker is currently installed and the computer acting as the Auction Night Server must accept USB Flash drives (commonly known as a memory stick or thumb drive). Follow these steps to move the organization's copy of Auction-Tracker to the event:
