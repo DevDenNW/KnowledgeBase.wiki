@@ -36,7 +36,7 @@
 <br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ### About The Tracker-Series
-The Tracker-Series is the pioneering suite of applications designed to manage charitable fundraising events. Events include benefit auctions, banquets, golf tournaments, and pledge-based (A'Thon) events. Four applications and a series of add-ins made up the suite. Under Mr. Wilson's ownership, from 1985 to 2017, these applications helped 501(c)(3), 501(c)(4), and 501(c)(9) nonprofits raise funds for great causes across North America. 
+The Tracker-Series is the pioneering suite of applications designed to manage charitable fundraising events. Events include benefit auctions, banquets, golf tournaments, and pledge-based (A'Thon) events. Four applications and a series of add-ins made up the suite. Under Mr. Wilson's ownership, from 1985 to 2017, these applications helped 501(c)(3), 501(c)(4), and 501(c)(9) nonprofits raise hundreds of millions of dollars for great causes across North America. 
 
 ### Document Focus
 As a part of the corporation's application support process, Knowledge Base documents are designed to supplement an application's core documentation. Subjects, including application processes, event fundraising ideas and tips, and utility downloads, make up the Knowledge Base. Documents are added to the repository on an as-needed basis year over year.  
